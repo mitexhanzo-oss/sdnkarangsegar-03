@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SDN Karangsegar 03</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Animasi Background -->
+    <div id="particles-js"></div>
+    
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>SDN KARANGSEGAR 03</h1>
+                <p>Membentuk Generasi Berkualitas</p>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#beranda">Beranda</a></li>
+                    <li><a href="#profil">Profil</a></li>
+                    <li><a href="#galeri">Galeri</a></li>
+                    <li><a href="#kontak">Kontak</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="beranda" class="hero">
+        <div class="container">
+            <h2>Selamat Datang di</h2>
+            <h1>SDN KARANGSEGAR 03</h1>
+            <p>Menyediakan pendidikan berkualitas untuk membentuk karakter generasi muda yang unggul</p>
+            <a href="#profil" class="btn-primary">Pelajari Lebih Lanjut</a>
+        </div>
+    </section>
+
+    <!-- Profil Sekolah -->
+    <section id="profil" class="profil">
+        <div class="container">
+            <h2>Profil Sekolah</h2>
+            <div class="profil-content">
+                <div class="profil-text">
+                    <h3>SDN Karangsegar 03</h3>
+                    <p>Merupakan sekolah dasar negeri yang berkomitmen untuk memberikan pendidikan terbaik bagi anak bangsa. Kami fokus pada pengembangan karakter, kreativitas, dan kemampuan akademik siswa.</p>
+                    <div class="visi-misi">
+                        <div class="visi">
+                            <h4>Visi</h4>
+                            <p>Menjadi sekolah dasar unggulan yang menghasilkan generasi cerdas, kreatif, dan berakhlak mulia.</p>
+                        </div>
+                        <div class="misi">
+                            <h4>Misi</h4>
+                            <ul>
+                                <li>Menyelenggarakan pendidikan berkualitas</li>
+                                <li>Mengembangkan potensi siswa secara optimal</li>
+                                <li>Membentuk karakter dan kepribadian yang baik</li>
+                                <li>Meningkatkan kualitas sarana dan prasarana</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="profil-image">
+                    <img src="https://placehold.co/500x300/4a90e2/ffffff?text=SDN+Karangsegar+03" alt="Foto Sekolah">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeri -->
+    <section id="galeri" class="galeri">
+        <div class="container">
+            <h2>Kegiatan Sekolah</h2>
+            <div class="galeri-grid">
+                <div class="galeri-item" onclick="showKegiatan('senam')">
+                    <img src="https://placehold.co/300x200/7b68ee/ffffff?text=Kegiatan+1" alt="Senam Sehat">
+                    <div class="galeri-caption">Senam Sehat</div>
+                </div>
+                <div class="galeri-item" onclick="showKegiatan('pramuka')">
+                    <img src="https://placehold.co/300x200/ff6b6b/ffffff?text=Kegiatan+2" alt="Pramuka">
+                    <div class="galeri-caption">Pramuka</div>
+                </div>
+                <div class="galeri-item" onclick="showKegiatan('upacara')">
+                    <img src="https://placehold.co/300x200/4ecdc4/ffffff?text=Kegiatan+3" alt="Upacara">
+                    <div class="galeri-caption">Upacara</div>
+                </div>
+                <div class="galeri-item" onclick="showKegiatan('seni')">
+                    <img src="https://placehold.co/300x200/ffd166/ffffff?text=Kegiatan+4" alt="Seni">
+                    <div class="galeri-caption">Seni</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal Kegiatan -->
+    <div id="kegiatan-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="kegiatan-detail"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="kontak">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>SDN KARANGSEGAR 03</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Jl. Segaran No. ..../....</p>
+                    <p><i class="fas fa-home"></i> Desa Babakan Rengas</p>
+                    <p><i class="fas fa-map-signs"></i> Kec. Pebayuran, Kab. Bekasi</p>
+                    <p><i class="fas fa-envelope"></i> sdnkarangsegar03@example.com</p>
+                    <p><i class="fas fa-phone"></i> Telepon: (0281) 123456</p>
+                </div>
+                <div class="footer-creator">
+                    <h4>Pembuat Website</h4>
+                    <p>Fahmi M.Y</p>
+                    <div class="social-media">
+                        <a href="https://instagram.com/fhmi23456" target="_blank"><i class="fab fa-instagram"></i> fhmi23456</a>
+                        <a href="https://tiktok.com/@fahmim.y" target="_blank"><i class="fab fa-tiktok"></i> fahmim.y</a>
+                        <a href="https://wa.me/6283800101097" target="_blank"><i class="fab fa-whatsapp"></i> 083800101097</a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 SDN Karangsegar 03. Hak Cipta Dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
